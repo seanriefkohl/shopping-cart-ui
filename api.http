@@ -1,0 +1,10 @@
+### Crear producto
+POST http://localhost:8000/products
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Product One",
+  "description": "Test",
+  "price": 10
+}
